@@ -1,5 +1,5 @@
 // Scramble-in text: letters cycle through random glyphs, then lock left to right.
-// Our own code (CONNECT AI LAB). Deterministic: same frame = same letters.
+// Our own code (AI Build Master). Deterministic: same frame = same letters.
 import React from 'react';
 import {random, useCurrentFrame, useVideoConfig} from 'remotion';
 

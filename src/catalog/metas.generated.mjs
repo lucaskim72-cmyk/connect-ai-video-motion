@@ -1300,7 +1300,7 @@ export const METAS = {
   "dur": 3,
   "family": "kit-endcard",
   "example": {
-   "text": "CONNECT AI LAB",
+   "text": "AI Build Master",
    "sub": "Subscribe"
   },
   "dir": "catalog/kit/endcard",
@@ -1359,7 +1359,7 @@ export const METAS = {
   },
   "example": {
    "text": "AI Mentor Jay",
-   "sub": "CONNECT AI LAB"
+   "sub": "AI Build Master"
   },
   "dir": "catalog/kit/nametag",
   "component": "index.tsx"

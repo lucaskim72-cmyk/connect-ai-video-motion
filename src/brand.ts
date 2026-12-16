@@ -1,4 +1,4 @@
-// CONNECT AI LAB look: black × gold base, thin sans, subject colours on top.
+// AI Build Master look: black × gold base, thin sans, subject colours on top.
 import {loadFont} from '@remotion/google-fonts/Inter';
 
 const inter = loadFont('normal', {weights: ['200', '300', '400', '500'], subsets: ['latin']});
